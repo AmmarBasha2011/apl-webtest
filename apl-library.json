@@ -1,0 +1,20 @@
+{
+  "name": "webtest",
+  "package": "WebTest",
+  "version": "1.0.0",
+  "title": "مكتبة webtest — مكتبة webtest للغة APL للغة APL",
+  "description": "مكتبة webtest للغة APL. كلمات عربية للغة APL تلف حزمة webtest.",
+  "entry": "webtest_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "WebTest"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "webtest"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-webtest"
+}
